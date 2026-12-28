@@ -1,0 +1,117 @@
+# 업데이트: 2026-12-28 11:45 KST
+# Status: local build — single local git commit; no external push, no Release, no DOI (DOI pending)
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; local build preprint, not peer reviewed; no DOI yet — DOI pending) and the prior work it builds on (Claude Conjecture #282, Version 2, 2026-12-17; Altae-Tran et al. 2023 Science 10.1126/science.adi1910; Hino et al. 2023 Cell 10.1016/j.cell.2023.08.031; Wu et al. 2023 Nat Chem Biol 10.1038/s41589-023-01380-9)."
+type: software
+title: "An independent computational audit of Claude Conjecture #282 — a Cas12f-like phage protein with a degenerate RuvC and a fused GIY-YIG domain: a three-job (15-model) AlphaFold 3 guide-specific assembly test with a template-free control"
+abstract: >-
+  Independent computational audit of Claude Conjecture #282 (Cas12f-like phage proteins with a
+  degenerate RuvC may cut DNA with a fused GIY-YIG domain; Version 2, 2026-12-17). Phase 1
+  re-verifies public records: Table S1 of Altae-Tran et al. 2023 (127,994 representatives) has
+  47 sequences >=430 aa with R at 395 and E at 423; the unique PF10544-positive one is
+  IMG_3300015360&&0163144_10299037&&10_1591_-1 (526 aa; SHA-256 99b164e5...c1dae). BLOSUM45
+  local alignment: AsCas12f1 score 218 (85/306 identities, 27.8 %), homolog A0A6N7XIU3 score 106
+  (50/156, 32.1 %, 29.7 % coverage). Catalytic triad D225/E324/D401 maps to S233 / gap / gap;
+  zinc-finger C372->C368 only (PF07282 no hit); PF10544 envelope 372-462 (91 aa; domain score
+  16.9, i-E 3.9e-7); PF01541 silent; homolog R152->R395 and E177->E423 exact. Conjecture Method
+  "AsCas12f1 position 364" does not match the literature catalytic triad (D364A active).
+  AlphaFold DB AF-A0A6N7XIU3-F1 v6 (global pLDDT 84.88) templates 1YWL, 1YD6, 1ZG2, 4XLG
+  (1YD6/4XLG GIY-YIG nucleases -> template-circular). Phase 2: three AlphaFold Server jobs x 5
+  models = 15 models, one seed per job; chains verified from output mmCIF + token counts:
+  A = protein 526 aa, B = DNA 35 nt (input NTS, spacer-complementary, carries designed 5'-TTA),
+  C = DNA 35 nt (input TS, spacer-sense), D = sgRNA 224 nt (8J12 AsCas12f1 surrogate).
+  guide (seed 282001, template ON): ipTM 0.67-0.68, pTM 0.65-0.67, chain-pair ipTM A-B 0.78-0.79,
+  A-C 0.56-0.59, A-D 0.66-0.67, PAE min A->D 1.87-2.22 A, A->B 2.02-2.22 A, A->C 2.27-2.52 A,
+  protein CA pLDDT 76.89-77.24, GIY-YIG 372-462 CA pLDDT 71.12-72.29, sgRNA pLDDT 47.51-49.85,
+  DNA pLDDT 58.06-60.53. Template-free (seed 282004, no templates/ directory, _ma_template = 0
+  rows): ipTM 0.64-0.67, pTM 0.64-0.66, A-B 0.73-0.77, A-C 0.54-0.57, A-D 0.62-0.66, PAE A->D
+  2.14-2.83 A, A->B 2.35-2.96 A, A->C 2.53-3.23 A, protein CA 76.23-76.82, GIY-YIG CA 72.03-73.08,
+  sgRNA 44.34-48.96, DNA 54.94-58.00, R395-DNA C 3.01-8.70 A, E423-DNA C 6.17-13.63 A. Scrambled
+  guide (seed 282002, template ON): ipTM 0.14 (5/5), pTM 0.37-0.38, A-B 0.10-0.16, A-C 0.10-0.16,
+  A-D 0.11-0.14, PAE A->D 20.76-24.38 A, A->B 19.89-26.39 A, A->C 20.15-26.08 A, sgRNA 25.21-26.68,
+  DNA 29.52-32.24, protein CA 69.11-70.06, GIY-YIG CA 69.19-71.01. The guide-specific assembly
+  signal is complete (5/5) in both match-guide jobs (ipTM +0.50 to +0.54 over scrambled) and
+  survives template removal (notpl - guide mean ipTM -0.018). Caveats: in 10/10 match-guide
+  models the 20-nt spacer pairs 20/20 with chain B (nt 4-23), B-C duplex melted to 12/35,
+  whereas scrambled keeps 35/35 B-C duplex and 0 guide-DNA pairs; but the 8J12 reference has the
+  TTN PAM (TTA) 5' of the spacer-identical protospacer on the displaced strand, while the input
+  design placed TTA 5' of the reverse-complement protospacer on chain B, so the PAM-protospacer
+  strand polarity is reversed relative to 8J12. Scrambled models also graze R395/E423 in 4/5
+  models (2.12-4.72 A; m0 R395-B 4.72/E423-B 2.89; m2 4.22/2.14; m3 4.14/3.65; m4 R395-C
+  2.12 A) -> atom-distance metrics alone cannot establish catalytic activity or target binding.
+  AF3 templates (template ON): 7L48 Cas12f (198-377), 7C7L Cas14a.1 (204-377), 5IVA/2N8X LptE
+  (203-318/203-278), protein-only, <=6 residues of GIY-YIG 372-462, no GIY-YIG nuclease template.
+  Core 1-371 pairwise CA RMSD within jobs: guide 1.2 A, template-free 5.05 A (4/5 models match
+  guide at 0.8-1.4 A; noTpl3 outlier 9-11 A), scrambled 8.65 A. AF3 has_clash = 0.0 in all 15
+  models but protein-sgRNA minimum heavy-atom distances 0.56-1.61 A. No wet-lab data; catalytic
+  cleavage untested; guide RNA is the 8J12 surrogate (the fusion's 146-column CM guide is not
+  public); one seed per job; no priority claim; not peer reviewed. Local build (v1.0.0; no
+  external push, no Release, no DOI yet).
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-28
+license: CC-BY-4.0
+keywords:
+  - Claude Conjecture 282
+  - Cas12f
+  - Cas12f1
+  - GIY-YIG
+  - T5orf172
+  - PF10544
+  - degenerate RuvC
+  - AlphaFold Server
+  - AlphaFold 3
+  - template-free control
+  - structural audit
+repository-code: "local (not pushed)"
+references:
+  - type: article
+    title: "Claude Conjectures — Conjecture #282: Cas12f-like phage proteins with a degenerate RuvC may cut DNA with a fused GIY-YIG domain (Version 2, 2026-12-17)"
+    authors:
+      - name: "Anthropic"
+    year: 2026
+    url: "https://conjectures.claude.com/genome-gazing/282"
+  - type: article
+    title: "The widespread IS200/IS605 transposon family encodes diverse programmable RNA-guided endonucleases"
+    authors:
+      - name: "Altae-Tran, H."
+    journal: "Science"
+    volume: 382
+    start: 42
+    end: 50
+    year: 2023
+    doi: "10.1126/science.adi1910"
+  - type: article
+    title: "An AsCas12f-based compact genome-editing tool derived by deep mutational scanning and structural analysis"
+    authors:
+      - name: "Hino, T."
+    journal: "Cell"
+    volume: 186
+    start: 4920
+    end: 4935
+    year: 2023
+    doi: "10.1016/j.cell.2023.08.031"
+  - type: article
+    title: "An engineered hypercompact CRISPR-Cas12f system with boosted gene-editing activity"
+    authors:
+      - name: "Wu, T."
+    journal: "Nature Chemical Biology"
+    volume: 19
+    start: 1384
+    end: 1393
+    year: 2023
+    doi: "10.1038/s41589-023-01380-9"
+  - type: article
+    title: "Accurate structure prediction of biomolecular interactions with AlphaFold 3"
+    authors:
+      - name: "Abramson, J."
+    journal: "Nature"
+    volume: 630
+    start: 493
+    end: 500
+    year: 2024
+
+# 업데이트: 2026-12-28 11:45 KST · v1.0.0 local build (not released; DOI pending) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

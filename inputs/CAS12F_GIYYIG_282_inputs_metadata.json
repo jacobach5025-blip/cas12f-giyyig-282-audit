@@ -1,0 +1,89 @@
+{
+ "generated": "2026-12-27 KST",
+ "source": {
+  "representative_fusion": "Table S1 (Altae-Tran 2023 Science, PMC10910872) c30_id = IMG_3300015360&&0163144_10299037&&10_1591_-1; aa_seq column; 526 aa",
+  "homolog_model": "AlphaFold DB A0A6N7XIU3 (214 aa, Tissierella pigra FYJ83_10815) — conjecture가 superpose에 쓴 모델",
+  "guide_scaffold_proxy": "PDB 8J12 entity 4 (AsCas12f1 sgRNA, 224 nt; Hino et al. 2023 Cell) — conjecture의 146-column CM scaffold 서열은 미공개이므로 대리(scaffold surrogate)로 사용",
+  "target_dna_design": "NTS 5'-[TTN PAM TTA]-[revcomp(spacer20)]-[3' flank 12 nt, 8J12 유래]-3'; TS=revcomp(NTS)"
+ },
+ "checks": {
+  "prot_len_526": true,
+  "R395": true,
+  "E423": true,
+  "scaffold_204": true,
+  "spacer_20": true,
+  "nts_len_35": true,
+  "ts_is_rc_of_nts": true,
+  "ts_contains_spacer_sense": true,
+  "nts_starts_TTN": true,
+  "domain_len_91": true,
+  "scrambled_spacer": "CGGUUCGCGUGGAUUAAAGG",
+  "scrambled_spacer_shuffle": "ACGUGGUAGGGUAGCAUCUG"
+ },
+ "sequences": {
+  "prot": {
+   "len": 526,
+   "sha256": "99b164e502e9d53e7efe1b3e0b3d293519958f2c84264977914b717add0c1dae"
+  },
+  "guide_8J12_full": {
+   "len": 224,
+   "sha256": "bc23fec872b1e7e8bd807b0127d407dab9ccf6defb83ff2d8b09f2d6b4a1cbc1"
+  },
+  "scaffold": {
+   "len": 204,
+   "seq": "GGAUACUUCUAUUCGUCGGUUCAGCGACGAUAAGCCGAGAAGUGCCAAUAAAACUGUUAAGUGGUUUGGUAACGCUCGGUAAGGUAGCCAAAAGGCUGAAACUCCGUGCACAAAGACCGCACGGACGCUUCACAUAUAGCUCAUAAACAAAUGUCGUCGACCUCUAAUAGCGAAAGUUUGCGAGCUAGCUUGUGGAGUGUGAAC"
+  },
+  "spacer": {
+   "len": 20,
+   "seq": "GGAAAUUAGGUGCGCUUGGC"
+  },
+  "NTS": {
+   "len": 35,
+   "seq": "TTAGCCAAGCGCACCTAATTTCCTAAATTAGAAAA"
+  },
+  "TS": {
+   "len": 35,
+   "seq": "TTTTCTAATTTAGGAAATTAGGTGCGCTTGGCTAA"
+  },
+  "domain_only": {
+   "len": 91,
+   "seq": "HVYFAYDLHSHRVKIGRTQGGKDRLKAFWTMQPDLILLAVDNRAQSRLVAMEKHYHAYFDNHRVVNRDKSGRELFAADPVLQWLRAVGWLG",
+   "range_1based": [
+    372,
+    462
+   ]
+  }
+ },
+ "jobs": {
+  "af3_cas12f_giyyig282_repfusion_guide_TTNdsDNA.json": {
+   "seed": "282001",
+   "chains": "prot(526)+sgRNA(224)+NTS(35)+TS(35)",
+   "tokens_approx": 820,
+   "useStructureTemplate": true
+  },
+  "af3_cas12f_giyyig282_repfusion_scrambled_guide.json": {
+   "seed": "282002",
+   "chains": "prot(526)+sgRNA_scrambled(224)+NTS(35)+TS(35)",
+   "tokens_approx": 820,
+   "useStructureTemplate": true
+  },
+  "af3_cas12f_giyyig282_repfusion_monomer.json": {
+   "seed": "282003",
+   "chains": "prot(526)",
+   "tokens_approx": 526,
+   "useStructureTemplate": true
+  },
+  "af3_cas12f_giyyig282_repfusion_guide_TTNdsDNA_noTemplate.json": {
+   "seed": "282004",
+   "chains": "prot(526)+sgRNA(224)+NTS(35)+TS(35)",
+   "tokens_approx": 820,
+   "useStructureTemplate": false
+  },
+  "af3_cas12f_giyyig282_giyyig_domain_only.json": {
+   "seed": "282005",
+   "chains": "GIY-YIG domain 372-462 (91 aa)",
+   "tokens_approx": 91,
+   "useStructureTemplate": false
+  }
+ }
+}

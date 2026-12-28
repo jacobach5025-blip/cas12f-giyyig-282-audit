@@ -1,0 +1,19 @@
+[
+ {
+  "name": "cas12f_giyyig282_giyyig_domain_only",
+  "modelSeeds": [
+   "282005"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "HVYFAYDLHSHRVKIGRTQGGKDRLKAFWTMQPDLILLAVDNRAQSRLVAMEKHYHAYFDNHRVVNRDKSGRELFAADPVLQWLRAVGWLG",
+     "count": 1,
+     "useStructureTemplate": false
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]

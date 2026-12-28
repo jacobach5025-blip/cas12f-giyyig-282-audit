@@ -1,0 +1,47 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
+derived results (results/), the figures (figures/) and the AF3 input JSON files
+(inputs/) to the extent they are authored works of the author.
+
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (local build; not released;
+DOI pending), 2026-12-28.
+업데이트: 2026-12-28 11:45 KST
+
+You are free to:
+  • Share — copy and redistribute the material in any medium or format
+  • Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  • Attribution — You must give appropriate credit, provide a link to the
+    licence, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+  • No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the licence permits.
+
+No warranties are given. The full legal text of CC BY 4.0 is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+AlphaFold Server output (summary confidence metrics, PAE-derived statistics,
+pLDDT, distances, contacts and pairing counts from the three completed jobs:
+cas12f_giyyig282_repfusion_guide_TTNdsDNA, seed 282001;
+cas12f_giyyig282_repfusion_guide_TTNdsDNA_noTpl, seed 282004; and
+cas12f_giyyig282_repfusion_scrambled_guide, seed 282002; 5 models each, 15
+models in total) is NOT relicensed under CC BY 4.0: it remains subject to the
+AlphaFold Server Output Terms of Use (terms_of_use.md;
+https://alphafoldserver.com/output-terms). No AF3 output coordinates (mmCIF),
+full-data JSON, PAE matrices or MSAs are redistributed in this package.
+
+Public database records cited (UniProt, Pfam, AlphaFold DB, RCSB PDB, Table S1
+of Altae-Tran et al. 2023 Science) remain subject to their providers' terms and
+are not relicensed here.
+
+Suggested attribution:
+  Gilboda (@gilboda1), Ph.D. "Independent computational audit of Claude Conjecture #282 — a Cas12f-like
+  phage protein with a degenerate RuvC and a fused GIY-YIG domain: a three-job (15-model) AlphaFold 3
+  guide-specific assembly test with a template-free control."
+  Version 1.0.0 (local build; not released; DOI pending), 2026-12-28 (업데이트: 2026-12-28 11:45 KST).
+  ORCID 0009-0007-7658-6561.

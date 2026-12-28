@@ -1,0 +1,302 @@
+{
+ "update": "2026-12-28 11:45 KST",
+ "research_root": "/workspace/research/cas12f-giyyig-282",
+ "conjecture_282": {
+  "url": "https://conjectures.claude.com/genome-gazing/282",
+  "title": "Cas12f-like phage proteins with a degenerate RuvC may cut DNA with a fused GIY-YIG domain",
+  "version": 2,
+  "status": "conjecture",
+  "released_at": "2026-12-17T16:21:51Z",
+  "content_sha256": "7f74eb363c0059ab77a977ad9a76dcaccac35bb598add0d0a7b5a9682c0b3efe",
+  "block_labels": {
+   "significance": 1,
+   "summary": 1,
+   "figure": 1,
+   "evidence": 4,
+   "questions": 1,
+   "references": 1,
+   "data": 6
+  },
+  "index_revision": 1797962665,
+  "index_total": 270,
+  "index_row_282": {
+   "id": "282",
+   "current_version": 2,
+   "first_version": 2,
+   "status": "conjecture",
+   "section": "gene-editors",
+   "first_released_at": "2026-12-17T02:18:43Z",
+   "status_changed_at": null,
+   "is_work_active": null
+  }
+ },
+ "representative_fusion": {
+  "source": "Altae-Tran et al. 2023 Science Table S1 (PMC10910872; NIHMS1969090-supplement-Table_S1.tsv)",
+  "c30_id": "IMG_3300015360&&0163144_10299037&&10_1591_-1",
+  "length_aa": 526,
+  "sha256": "99b164e502e9d53e7efe1b3e0b3d293519958f2c84264977914b717add0c1dae",
+  "R395": true,
+  "E423": true,
+  "table_s1_n_rows": 127994,
+  "rows_with_R395_E423_ge430": 47,
+  "pf10544_positive_among_47": [
+   "IMG_3300015360&&0163144_10299037&&10_1591_-1"
+  ],
+  "pf10544_domain_on_candidate": {
+   "i_evalue": 1.8124605575390287e-05,
+   "score": 16.876052856445312,
+   "env_from": 372,
+   "env_to": 462,
+   "ali_from": 373,
+   "ali_to": 458
+  },
+  "table_s1_row": {
+   "N_cr": "8",
+   "N_cr_search": "8",
+   "N": "17",
+   "N_eff": "11.892500000000002",
+   "N_eff_search": "11.892500000000002",
+   "weighted_icity": "0.6726928736598695",
+   "weighted_icity_search": "0.6726928736598695"
+  }
+ },
+ "hmm_scans_candidate": {
+  "PF10544": [
+   {
+    "name": "cand",
+    "score": 19.654659271240234,
+    "evalue": 5.244157914423285e-08,
+    "domains": [
+     {
+      "i_evalue": 0.19828385742857804,
+      "score": -1.4378974437713623,
+      "env_from": 77,
+      "env_to": 169,
+      "ali_from": 108,
+      "ali_to": 125
+     },
+     {
+      "i_evalue": 3.856299058593678e-07,
+      "score": 16.876052856445312,
+      "env_from": 372,
+      "env_to": 462,
+      "ali_from": 373,
+      "ali_to": 458
+     }
+    ]
+   }
+  ],
+  "PF01541": [],
+  "PF07282": []
+ },
+ "alignments_BLOSUM45_local": {
+  "params": {
+   "mode": "local",
+   "matrix": "BLOSUM45",
+   "open_gap": "-11",
+   "extend_gap": "-1"
+  },
+  "cand_vs_AsCas12f1": {
+   "score": 218.0,
+   "identities": 85,
+   "aligned_columns": 306,
+   "identity_pct": 27.8
+  },
+  "cand_vs_homolog": {
+   "score": 106.0,
+   "identities": 50,
+   "aligned_columns": 156,
+   "identity_pct": 32.1
+  },
+  "cand_vs_homolog_coverage_of_fusion_pct": 29.7,
+  "catalytic_map_AsCas12f1": {
+   "D225_RuvC-I": {
+    "ref_pos": 225,
+    "cand_pos": 233,
+    "ref_aa": "D",
+    "cand_aa": "S"
+   },
+   "E324_RuvC-II": {
+    "ref_pos": 324,
+    "cand_pos": null,
+    "ref_aa": "E",
+    "cand_aa": null
+   },
+   "D401_RuvC-III": {
+    "ref_pos": 401,
+    "cand_pos": null,
+    "ref_aa": "D",
+    "cand_aa": null
+   },
+   "R383": {
+    "ref_pos": 383,
+    "cand_pos": null,
+    "ref_aa": "R",
+    "cand_aa": null
+   },
+   "C372_Zn": {
+    "ref_pos": 372,
+    "cand_pos": 368,
+    "ref_aa": "C",
+    "cand_aa": "C"
+   },
+   "C375_Zn": {
+    "ref_pos": 375,
+    "cand_pos": null,
+    "ref_aa": "C",
+    "cand_aa": null
+   },
+   "C391_Zn": {
+    "ref_pos": 391,
+    "cand_pos": null,
+    "ref_aa": "C",
+    "cand_aa": null
+   },
+   "C394_Zn": {
+    "ref_pos": 394,
+    "cand_pos": null,
+    "ref_aa": "C",
+    "cand_aa": null
+   },
+   "D364_non_catalytic": {
+    "ref_pos": 364,
+    "cand_pos": 360,
+    "ref_aa": "D",
+    "cand_aa": "T"
+   }
+  },
+  "homolog_active_site": {
+   "R152": {
+    "ref_pos": 152,
+    "cand_pos": 395,
+    "ref_aa": "R",
+    "cand_aa": "R"
+   },
+   "E177": {
+    "ref_pos": 177,
+    "cand_pos": 423,
+    "ref_aa": "E",
+    "cand_aa": "E"
+   }
+  }
+ },
+ "homolog_A0A6N7XIU3": {
+  "uniprot_entry_type": "UniProtKB unreviewed (TrEMBL)",
+  "length": 214,
+  "protein_name": null,
+  "afdb_entry": "AF-A0A6N7XIU3-F1",
+  "afdb_latest_version": 6,
+  "afdb_global_plddt": 84.88,
+  "afdb_fraction_plddt_very_high": 0.533,
+  "afdb_templates": [
+   "1YWL",
+   "1YD6",
+   "1ZG2",
+   "4XLG"
+  ],
+  "afdb_ca_plddt_mean": null,
+  "note": "1YD6 = UvrC GIY-YIG domain; 4XLG = Slx1 GIY-YIG nuclease; 1YWL / 1ZG2 = small proteins (NMR). Template-circular for the GIY-YIG fold."
+ },
+ "reference_8J12": {
+  "entity2_DNA_len": 38,
+  "entity3_DNA_len": 38,
+  "entity4_RNA_len": 224,
+  "entity2_sequence": "GAATGGTTCAAGCGCACCTAATTTCCTAAATTAGAAAA",
+  "entity3_sequence": "TTTTCTAATTTAGGAAATTAGGTGCGCTTGAACCATTC",
+  "spacer": "GGAAATTAGGTGCGCTTGGC",
+  "entity3_spacer18_pos_0based": 12,
+  "entity3_spacer19_match": 18,
+  "entity3_upstream_pam_3nt": "TTA",
+  "entity2_rc_spacer17_pos_0based": 9,
+  "entity2_rc_spacer17_match": 17,
+  "note": "8J12: the TTN-like PAM (TTA) sits 5' of the spacer-identical protospacer on entity 3 (displaced non-target strand); the sgRNA spacer pairs with the complementary entity 2. In the AF3 input design, TTA was placed 5' of the reverse-complement protospacer on chain B (the spacer-complementary strand), i.e. the PAM-protospacer strand polarity is reversed relative to 8J12."
+ },
+ "af3_templates_guide_job": [
+  {
+   "pdb_id": "7L48",
+   "description": "Cas12f",
+   "query_min": 198,
+   "query_max": 377,
+   "overlap_372_462": 6
+  },
+  {
+   "pdb_id": "7C7L",
+   "description": "CRISPR-associated protein Cas14a.1",
+   "query_min": 204,
+   "query_max": 377,
+   "overlap_372_462": 6
+  },
+  {
+   "pdb_id": "5IVA",
+   "description": "LPS-assembly lipoprotein LptE",
+   "query_min": 203,
+   "query_max": 318,
+   "overlap_372_462": 0
+  },
+  {
+   "pdb_id": "2N8X",
+   "description": "LPS-assembly lipoprotein LptE",
+   "query_min": 203,
+   "query_max": 278,
+   "overlap_372_462": 0
+  }
+ ],
+ "novelty": {
+  "generated": "2026-12-27 KST",
+  "verdict": "공개 인덱스 기준 선행 감사 0팀 (2026-12-27 16:30 KST 조회). 비공개 채널·X/Bluesky·미공개 프리프린트는 미확인.",
+  "summary": {
+   "github_repos": {
+    "gh_cas12f_giyyig": 0,
+    "gh_giyyig_cas12f_fusion": 0,
+    "gh_cas12f_giyyig_phage": 0,
+    "gh_conjecture282": 1,
+    "gh_claude_conj282": 0,
+    "gh_gg282": 0,
+    "gh_img3300015360": 0,
+    "gh_A0A6N7XIU3": 0
+   },
+   "github_issues": {
+    "ghi_gg282": 0,
+    "ghi_conj282": 377783,
+    "ghi_cas12f_giyyig": 0,
+    "ghi_giyyig_cas12": 0
+   },
+   "zenodo": {
+    "zenodo_claude_conjectures": 36,
+    "zenodo_282": 0,
+    "zenodo_hash282": 25854,
+    "zenodo_gg282": 0,
+    "zenodo_genomegazing282": 0,
+    "zenodo_cas12f_giyyig": 0,
+    "zenodo_giyyig_cas12": 0,
+    "zenodo_A0A6N7XIU3": 0,
+    "zenodo_img3300015360": 0
+   },
+   "europepmc": {
+    "epmc_claude_all": 1,
+    "epmc_claude_282": 0,
+    "epmc_282": 1,
+    "epmc_cas12f_giyyig": 1,
+    "epmc_giyyig_cas12_fusion": 6,
+    "epmc_cas12_fusion_giyyig": 6,
+    "epmc_A0A6N7XIU3": 0,
+    "epmc_IMG_3300015360": 0,
+    "epmc_cas12f_giyyig_ppr": 0
+   },
+   "openalex": {
+    "oa_claude_282": null,
+    "oa_cas12f_giyyig": null,
+    "oa_giyyig_cas12": 15,
+    "oa_cas12f_giyyig_phage": null,
+    "oa_A0A6N7XIU3": null
+   },
+   "crossref": {
+    "cr_claude_282": 324488,
+    "cr_cas12f_giyyig": 403621,
+    "cr_giyyig_cas12": 9674,
+    "cr_cas12f_giyyig_phage": 959806,
+    "cr_A0A6N7XIU3": 0
+   }
+  }
+ }
+}
