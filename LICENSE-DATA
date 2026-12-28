@@ -4,9 +4,8 @@ This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
 derived results (results/), the figures (figures/) and the AF3 input JSON files
 (inputs/) to the extent they are authored works of the author.
 
-Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (local build; not released;
-DOI pending), 2026-12-28.
-업데이트: 2026-12-28 11:45 KST
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (published), 2026-12-28.
+업데이트: 2026-12-28 12:12 KST
 
 You are free to:
   • Share — copy and redistribute the material in any medium or format
@@ -43,5 +42,7 @@ Suggested attribution:
   Gilboda (@gilboda1), Ph.D. "Independent computational audit of Claude Conjecture #282 — a Cas12f-like
   phage protein with a degenerate RuvC and a fused GIY-YIG domain: a three-job (15-model) AlphaFold 3
   guide-specific assembly test with a template-free control."
-  Version 1.0.0 (local build; not released; DOI pending), 2026-12-28 (업데이트: 2026-12-28 11:45 KST).
-  ORCID 0009-0007-7658-6561.
+  Version 1.0.0 (published), 2026-12-28 (업데이트: 2026-12-28 12:12 KST).
+  GitHub Release v1.0.0 (https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit/releases/tag/v1.0.0);
+  Zenodo v1.0.0 Version DOI 10.5281/zenodo.25703811 (Concept DOI 10.5281/zenodo.25703810; Zenodo record
+  https://zenodo.org/records/25703811); ORCID 0009-0007-7658-6561.

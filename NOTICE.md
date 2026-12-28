@@ -1,12 +1,12 @@
 # NOTICE — attribution, AF3 terms, prior-work respect and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-28 11:45 KST**
+**Version 1.0.0 · 업데이트: 2026-12-28 12:12 KST**
 
-> **Status note.** This is a **local build preprint package** — local git repository, single local commit; **no external push, no GitHub Release, no Zenodo DOI (DOI pending)**. **Three** AlphaFold Server jobs were executed by the author (each 5 models, 15 models in total): (i) `cas12f_giyyig282_repfusion_guide_TTNdsDNA` — 526-aa fusion + 8J12 sgRNA surrogate (match spacer) + 35-bp TTN design dsDNA, seed **282001**, `useStructureTemplate: true`; (ii) `cas12f_giyyig282_repfusion_guide_TTNdsDNA_noTpl` — identical sequences, seed **282004**, `useStructureTemplate: false` (no `templates/` directory, zero `_ma_template` rows); (iii) `cas12f_giyyig282_repfusion_scrambled_guide` — reversed 20-nt spacer guide, seed **282002**, `useStructureTemplate: true`. Two further Phase-1 inputs (monomer, seed 282003; GIY-YIG domain-only, seed 282005) were prepared but **not submitted**.
+> **Status note.** This is a **public preprint package** — GitHub [jacobach5025-blip/cas12f-giyyig-282-audit](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit) (Release [`v1.0.0`](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit/releases/tag/v1.0.0), id 500288363; tag → `cf4b2de`) · Zenodo record [25703811](https://zenodo.org/records/25703811) (v1.0.0 Version DOI [10.5281/zenodo.25703811](https://doi.org/10.5281/zenodo.25703811); Concept DOI [10.5281/zenodo.25703810](https://doi.org/10.5281/zenodo.25703810)). **Three** AlphaFold Server jobs were executed by the author (each 5 models, 15 models in total): (i) `cas12f_giyyig282_repfusion_guide_TTNdsDNA` — 526-aa fusion + 8J12 sgRNA surrogate (match spacer) + 35-bp TTN design dsDNA, seed **282001**, `useStructureTemplate: true`; (ii) `cas12f_giyyig282_repfusion_guide_TTNdsDNA_noTpl` — identical sequences, seed **282004**, `useStructureTemplate: false` (no `templates/` directory, zero `_ma_template` rows); (iii) `cas12f_giyyig282_repfusion_scrambled_guide` — reversed 20-nt spacer guide, seed **282002**, `useStructureTemplate: true`. Two further Phase-1 inputs (monomer, seed 282003; GIY-YIG domain-only, seed 282005) were prepared but **not submitted**.
 
 ## 1. Scope
 
-This package is the record of a computational preprint prepared on 2026-12-28 (KST) that independently audits Claude Conjecture #282 (Cas12f-like phage proteins with a degenerate RuvC and a fused GIY-YIG domain). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** local build (not released; DOI pending).
+This package is the record of a computational preprint prepared on 2026-12-28 (KST) that independently audits Claude Conjecture #282 (Cas12f-like phage proteins with a degenerate RuvC and a fused GIY-YIG domain). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** public preprint — GitHub Release v1.0.0 (id 500288363) · Zenodo record 25703811 (Version DOI [10.5281/zenodo.25703811](https://doi.org/10.5281/zenodo.25703811); Concept DOI [10.5281/zenodo.25703810](https://doi.org/10.5281/zenodo.25703810)).
 
 ## 2. AI collaboration notice
 
@@ -51,3 +51,7 @@ Prior-work files were read for comparison only; their content remains under thei
 - Code in `scripts/` : MIT (`LICENSE`).
 - Text, tables and figures: CC BY 4.0 (`LICENSE-DATA`), except AF3-derived numbers and figures which are additionally subject to the AlphaFold Server Output Terms of Use (`terms_of_use.md`).
 - Raw public data (Table S1, UniProt, PDB, AlphaFold DB, Pfam) remain under their providers' terms and are not relicensed here. Raw AF3 outputs are not redistributed.
+
+---
+
+**업데이트: 2026-12-28 12:12 KST** · v1.0.0 · published preprint · Version DOI 10.5281/zenodo.25703811 (Concept DOI 10.5281/zenodo.25703810) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

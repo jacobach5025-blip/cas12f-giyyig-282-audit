@@ -1,9 +1,12 @@
-# #282 Cas12f–GIY-YIG fusion — independent computational preprint package: Phase 1 re-verification (Table S1 representative fusion, degenerate RuvC, PF10544 GIY-YIG, template circularity) and a three-job (15-model) AlphaFold 3 guide-specific assembly test with a template-free control (v1.0.0 local build; not released; DOI pending)
+# #282 Cas12f–GIY-YIG fusion — independent computational preprint package: Phase 1 re-verification (Table S1 representative fusion, degenerate RuvC, PF10544 GIY-YIG, template circularity) and a three-job (15-model) AlphaFold 3 guide-specific assembly test with a template-free control (v1.0.0 public preprint; Zenodo Version DOI 10.5281/zenodo.25703811; Concept DOI 10.5281/zenodo.25703810)
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25703811-brightgreen.svg)](https://doi.org/10.5281/zenodo.25703811)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25703810-blue.svg)](https://doi.org/10.5281/zenodo.25703810)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
 
-**업데이트: 2026-12-28 11:45 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **Status: local git repository, single local commit — no external push, no Release, no DOI (local build pending release / DOI pending)**
+**업데이트: 2026-12-28 12:12 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **v1.0.0 Version DOI: [10.5281/zenodo.25703811](https://doi.org/10.5281/zenodo.25703811)** · **Concept DOI: [10.5281/zenodo.25703810](https://doi.org/10.5281/zenodo.25703810)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**Status:** public preprint — GitHub [jacobach5025-blip/cas12f-giyyig-282-audit](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit) · Release [`v1.0.0`](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit/releases/tag/v1.0.0) (id 500288363) · Zenodo record [25703811](https://zenodo.org/records/25703811) (v1.0.0)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf) · **Audit notice:** [`NOTICE.md`](NOTICE.md)
 
@@ -118,4 +121,4 @@ Dependencies: Python 3.12 · numpy · pandas · matplotlib · reportlab · PyMuP
 - **AF3 chain map (all 15 models):** A = fusion protein 526 aa · B = DNA 35 nt (input NTS; spacer-complementary; carries designed 5′-TTA) · C = DNA 35 nt (input TS; spacer-sense) · D = sgRNA 224 nt (8J12 surrogate).
 - **AF3 inputs submitted:** seeds 282001 (guide, template ON), 282004 (guide, template-free), 282002 (scrambled, template ON). Prepared but not submitted: 282003 monomer, 282005 GIY-YIG domain-only.
 - **Citation:** see `CITATION.cff`. If you use this package, please also cite Claude Conjecture #282 (Anthropic, Version 2, 2026-12-17), Altae-Tran et al. 2023 *Science*, Wu et al. 2023 *Nat Chem Biol*, and Hino et al. 2023 *Cell* (PDB 8J12).
-- **Local build notice:** this is a local build only — no external GitHub push, no Release, no Zenodo DOI has been made. DOI pending.
+- **Publication record:** v1.0.0 is published as GitHub Release [`v1.0.0`](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit/releases/tag/v1.0.0) (id 500288363) and archived on Zenodo — record [25703811](https://zenodo.org/records/25703811); Version DOI [10.5281/zenodo.25703811](https://doi.org/10.5281/zenodo.25703811); Concept DOI [10.5281/zenodo.25703810](https://doi.org/10.5281/zenodo.25703810).

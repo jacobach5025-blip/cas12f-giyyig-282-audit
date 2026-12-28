@@ -1,7 +1,7 @@
-# 업데이트: 2026-12-28 11:45 KST
-# Status: local build — single local git commit; no external push, no Release, no DOI (DOI pending)
+# 업데이트: 2026-12-28 12:12 KST
+# Status: published preprint — GitHub Release v1.0.0 (id 500288363) · Zenodo record 25703811 (v1.0.0) · Version DOI 10.5281/zenodo.25703811 · Concept DOI 10.5281/zenodo.25703810
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; local build preprint, not peer reviewed; no DOI yet — DOI pending) and the prior work it builds on (Claude Conjecture #282, Version 2, 2026-12-17; Altae-Tran et al. 2023 Science 10.1126/science.adi1910; Hino et al. 2023 Cell 10.1016/j.cell.2023.08.031; Wu et al. 2023 Nat Chem Biol 10.1038/s41589-023-01380-9)."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; published preprint; Version DOI 10.5281/zenodo.25703811; Concept DOI 10.5281/zenodo.25703810; Zenodo record https://zenodo.org/records/25703811; GitHub Release v1.0.0) and the prior work it builds on (Claude Conjecture #282, Version 2, 2026-12-17; Altae-Tran et al. 2023 Science 10.1126/science.adi1910; Hino et al. 2023 Cell 10.1016/j.cell.2023.08.031; Wu et al. 2023 Nat Chem Biol 10.1038/s41589-023-01380-9)."
 type: software
 title: "An independent computational audit of Claude Conjecture #282 — a Cas12f-like phage protein with a degenerate RuvC and a fused GIY-YIG domain: a three-job (15-model) AlphaFold 3 guide-specific assembly test with a template-free control"
 abstract: >-
@@ -45,8 +45,9 @@ abstract: >-
   guide at 0.8-1.4 A; noTpl3 outlier 9-11 A), scrambled 8.65 A. AF3 has_clash = 0.0 in all 15
   models but protein-sgRNA minimum heavy-atom distances 0.56-1.61 A. No wet-lab data; catalytic
   cleavage untested; guide RNA is the 8J12 surrogate (the fusion's 146-column CM guide is not
-  public); one seed per job; no priority claim; not peer reviewed. Local build (v1.0.0; no
-  external push, no Release, no DOI yet).
+  public); one seed per job; no priority claim; not peer reviewed. Published preprint
+  (v1.0.0; Version DOI 10.5281/zenodo.25703811; Concept DOI 10.5281/zenodo.25703810; Zenodo record
+  25703811; GitHub Release v1.0.0).
 authors:
   - name: "Gilboda (@gilboda1), Ph.D."
     alias: gilboda1
@@ -66,7 +67,26 @@ keywords:
   - AlphaFold 3
   - template-free control
   - structural audit
-repository-code: "local (not pushed)"
+# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25703811 — Concept DOI (all versions): 10.5281/zenodo.25703810 — Zenodo record (v1.0.0): https://zenodo.org/records/25703811 — GitHub: https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit — Release v1.0.0 (id 500288363): https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit/releases/tag/v1.0.0 — 업데이트: 2026-12-28 12:12 KST
+doi: "10.5281/zenodo.25703811"
+url: "https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25703811"
+    description: "Version DOI of v1.0.0 (this version; Zenodo record 25703811)"
+  - type: doi
+    value: "10.5281/zenodo.25703810"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+  - type: url
+    value: "https://zenodo.org/records/25703811"
+    description: "Zenodo record (v1.0.0)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit/releases/tag/v1.0.0"
+    description: "GitHub Release v1.0.0 (id 500288363)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit"
+    description: "GitHub repository"
+repository-code: "https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit"
 references:
   - type: article
     title: "Claude Conjectures — Conjecture #282: Cas12f-like phage proteins with a degenerate RuvC may cut DNA with a fused GIY-YIG domain (Version 2, 2026-12-17)"
@@ -114,4 +134,4 @@ references:
     end: 500
     year: 2024
 
-# 업데이트: 2026-12-28 11:45 KST · v1.0.0 local build (not released; DOI pending) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561
+# 업데이트: 2026-12-28 12:12 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25703811; Concept DOI 10.5281/zenodo.25703810) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

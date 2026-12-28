@@ -1,8 +1,9 @@
 # Independent computational audit of Claude Conjecture #282 — a Cas12f-like phage protein with a degenerate RuvC and a fused GIY-YIG domain: a three-job (15-model) AlphaFold 3 guide-specific assembly test with a template-free control
 
-**업데이트: 2026-12-28 11:45 KST** · **Version 1.0.0 — local build (not released; DOI pending)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**
+**업데이트: 2026-12-28 12:12 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25703811)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
-**Status:** local git repository, single local commit — no external push, no Release, no DOI (local build pending release / DOI pending)
+**DOI:** [10.5281/zenodo.25703811](https://doi.org/10.5281/zenodo.25703811) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25703810](https://doi.org/10.5281/zenodo.25703810); Zenodo record <https://zenodo.org/records/25703811>)
+**Status:** public preprint — GitHub [jacobach5025-blip/cas12f-giyyig-282-audit](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit), Release `v1.0.0` (id 500288363); Zenodo record [25703811](https://zenodo.org/records/25703811) (v1.0.0)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AlphaFold Server output under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/` · `figures/` · `scripts/` · `inputs/`
 
@@ -31,8 +32,9 @@
 | Title | Independent computational audit of Claude Conjecture #282 — a Cas12f-like phage protein with a degenerate RuvC and a fused GIY-YIG domain: a three-job (15-model) AlphaFold 3 guide-specific assembly test with a template-free control |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) |
-| Status | local git repository, single local commit — no external push, no Release, no DOI (local build pending release / DOI pending) |
-| **업데이트** | **업데이트: 2026-12-28 11:45 KST** |
+| DOI | [10.5281/zenodo.25703811](https://doi.org/10.5281/zenodo.25703811) (v1.0.0 Version DOI) · [10.5281/zenodo.25703810](https://doi.org/10.5281/zenodo.25703810) (Concept DOI) |
+| Status | Public preprint — GitHub [jacobach5025-blip/cas12f-giyyig-282-audit](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit), Release `v1.0.0` (id 500288363); Zenodo record [25703811](https://zenodo.org/records/25703811) (v1.0.0) |
+| **업데이트** | **업데이트: 2026-12-28 12:12 KST** |
 | Data date | 2026-12-27 (KST) Phase 1 public snapshots + 2026-12-28 (KST) AF3 3 jobs (15 models) |
 | AF3 inputs | 3 submitted jobs: `cas12f_giyyig282_repfusion_guide_TTNdsDNA` 526 aa + sgRNA 224 nt + NTS/TS 35 bp (seed 282001, template ON) · `…_noTpl` same sequences (seed 282004, `useStructureTemplate: false`) · `…_scrambled_guide` reversed 20-nt spacer (seed 282002, template ON) — 5 models each; monomer (282003) and domain-only (282005) inputs prepared but not submitted |
 | Chain map (verified) | A = protein (526 aa, 526 tokens) · B = DNA 35 nt = input NTS (TTAGCCAAGCGCA…; 35 tokens) · C = DNA 35 nt = input TS (TTTTCTAATTTAGG…; 35 tokens) · D = sgRNA 224 nt (224 tokens) — from output mmCIF sequences and full_data token counts, all 15 models |
@@ -44,8 +46,9 @@
 
 | Version | Date · update | Changes |
 | --- | --- | --- |
-| **v1.0.0** | 2026-12-28 · **업데이트: 2026-12-28 11:45 KST** | First local build of the #282 package (single local commit; no external push, no Release, no DOI). Phase 1 re-verification (Table S1 representative fusion 526 aa, R395/E423, PF10544 372–462, RuvC-I D225→S233, E324/D401 gaps, Zn-finger loss, homolog R152→R395/E177→E423, AFDB template circularity 1YD6/4XLG, Method “position 364” mismatch). Phase 2: **three AF3 jobs × 5 models = 15 models** — match guide template ON (282001), match guide template-free (282004), scrambled guide template ON (282002); chain identity re-verified for all 15 models (A protein, B DNA NTS, C DNA TS, D sgRNA); full recomputation of confidence, PAE, pLDDT, contact and active-site geometry; template-free control added to remove the template-circularity concern; strand-polarity and atom-distance caveats documented. Figures 1–4 (300 dpi PNG + PDF), 15-model table (Appendix A), verdict table (Appendix B), glossary (Appendix C), `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`. |
+| **v1.0.0** | 2026-12-28 · **업데이트: 2026-12-28 12:12 KST** | First build of the #282 package (single commit; subsequently published as GitHub Release v1.0.0 (id 500288363, tag on `cf4b2de`) and Zenodo record 25703811 — v1.0.0 Version DOI 10.5281/zenodo.25703811; Concept DOI 10.5281/zenodo.25703810). Phase 1 re-verification (Table S1 representative fusion 526 aa, R395/E423, PF10544 372–462, RuvC-I D225→S233, E324/D401 gaps, Zn-finger loss, homolog R152→R395/E177→E423, AFDB template circularity 1YD6/4XLG, Method “position 364” mismatch). Phase 2: **three AF3 jobs × 5 models = 15 models** — match guide template ON (282001), match guide template-free (282004), scrambled guide template ON (282002); chain identity re-verified for all 15 models (A protein, B DNA NTS, C DNA TS, D sgRNA); full recomputation of confidence, PAE, pLDDT, contact and active-site geometry; template-free control added to remove the template-circularity concern; strand-polarity and atom-distance caveats documented. Figures 1–4 (300 dpi PNG + PDF), 15-model table (Appendix A), verdict table (Appendix B), glossary (Appendix C), `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`. |
 | — | **2026-12-28 11:45 KST** | Document update stamp of the v1.0.0 build — cover, document information table, every page header/footer, and this version history carry the same `업데이트` timestamp. |
+| — | **2026-12-28 12:12 KST** | Metadata update (DOI recorded): v1.0.0 published as GitHub Release (id 500288363) and Zenodo record 25703811 (Version DOI 10.5281/zenodo.25703811; Concept DOI 10.5281/zenodo.25703810) in README, CITATION.cff, NOTICE, MANUSCRIPT, LICENSE and LICENSE-DATA — metadata only; scientific text, numbers, scripts, figures and PDF unchanged. |
 
 ---
 
@@ -204,7 +207,7 @@ The **GIY-YIG domain (372–462) is a single well-defined fold** in all 15 model
 
 ## 6. Data and code availability
 
-- **Local package:** `publish/cas12f-giyyig-282-audit/` (single local git commit; not pushed; no Release; no DOI).
+- **Package:** `publish/cas12f-giyyig-282-audit/` — public preprint: GitHub [jacobach5025-blip/cas12f-giyyig-282-audit](https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit), Release v1.0.0 (id 500288363); Zenodo v1.0.0 Version DOI [10.5281/zenodo.25703811](https://doi.org/10.5281/zenodo.25703811) (Concept DOI [10.5281/zenodo.25703810](https://doi.org/10.5281/zenodo.25703810); record [25703811](https://zenodo.org/records/25703811)).
 - **Results:** `results/phase1_summary.json`, `results/af3_15model_table.json` / `.csv`, `results/af3_summary.json`, `results/verified_numbers.json`, `results/per_residue_plddt.json`, `results/structure_rmsd.json`.
 - **Scripts (run in order):** `scripts/00_phase1_recompute.py`, `scripts/01_analyze_af3_15models.py` (reads raw AF3 output from `../../research/cas12f-giyyig-282`; `--af3-root`), `scripts/02_make_fig1_benchmark.py`, `scripts/03_make_fig2_phase1.py`, `scripts/04_make_fig3_interface.py`, `scripts/05_make_fig4_active_fold.py`, `scripts/06_build_ko_pdf.py`; Phase-1 original scripts in `scripts/phase1/`.
 - **Raw AF3 outputs (mmCIF, full_data JSON, PAE, MSAs) are NOT redistributed** (AlphaFold Server Output Terms of Use, `terms_of_use.md`). Derived numbers, tables and figures are included.
